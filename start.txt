@@ -1,10 +1,12 @@
-====== Suśrutasaṃhitā ======
+====== The Suśruta Project: Appendices ======
 
 
-This is the repository for the manuscript transcriptions, collations, and editions
-of the connected with the [[http://sushrutaproject.github.io|sushrutaproject.github.io]], q.v. for the full details.
+This is an appendix repository for manuscript materials related to 
+ the [[http://sushrutaproject.github.io|Suśruta Project]], q.v. for the full details.
 
-For the main digital edition of the Suśrutasaṃhitā, see [[https://sushrutaproject1.github.io/Sushrutasamhita_Saktumiva2/|The Compendium of Suśruta According to the Nepalese Manuscripts (Saktumiva 2)]].
+For the main digital edition of the Suśrutasaṃhitā, 
+see [[https://sushrutaproject1.github.io/Sushrutasamhita_Saktumiva2/|The Compendium of Suśruta 
+According to the Nepalese Manuscripts (Saktumiva 2)]].
 
 This repository is currently maintained by Dominik Wujastyk.
 
@@ -20,5 +22,6 @@ See [[wiki:susrutaproject:ms-iolr-taylor-1842:start|Taylor 1842]]
 
 ===== Copyright and Licensing =====
 
-All files in this Github repository are copyrighted (C) Dominik Wujastyk 2020-2026. They are distributed under a [[https://creativecommons.org/licenses/by-sa/4.0/|Creative Commons BY-SA]] licence.
+All files in this Github repository are copyrighted (C) Dominik Wujastyk 2020-2026. 
+They are distributed under a [[https://creativecommons.org/licenses/by-sa/4.0/|Creative Commons BY-SA]] licence.
 
