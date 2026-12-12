@@ -1,4 +1,9 @@
-This is the website for the online edition and manuscript transcriptions created as part of the [Sushruta Project](http://sushrutaproject1.github.io) **as presented through Saktumiva 1**.
+This is the website for the online edition and manuscript transcriptions created as part of the [Sushruta Project](http://sushrutaproject1.github.io) **as presented through Saktumiva 1**.  It was discontinued in mid-2026.  Since then, updates and refinements have been published using Saktumiva 2.  Please refer to the [Saktumiva 2 website](https://sushrutaproject1.github.io/Sushrutasamhita_Saktumiva2/) for the latest versions of all files.
+
+------
+
+## Notes of historical value only, referring to Saktumiva 1
+
 Here, you may view the evolving critical editions of several parts of the *Suśrutasaṃhitā*.  You can also read the various manuscript transcriptions individually, or collate and compare them using the Saktumiva 1 interface.  
 
 Here are [further instructions for readers](https://saktumiva.org/wiki/users).

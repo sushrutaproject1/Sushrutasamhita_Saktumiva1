@@ -7,17 +7,9 @@
     ]{book} 
 \usepackage{incremental_SS_Translation} 
 \addbibresource{incremental_SS_Translation.bib}
-
-
-\usepackage{tikz}
-\usetikzlibrary{arrows.meta}
-%
 %
 % private macros for switching between chapters    
-\newif \ifkalpa 
-\newif\ifsarira
-\newif\ifcikitsa
-\newif\ifjason%
+\newif \ifkalpa \newif\ifsarira \newif\ifcikitsa \newif\ifjason%
 %
 %\cikitsatrue
 %\kalpatrue
@@ -59,28 +51,19 @@
 %        chapters/translation 5-06,   
         chapters/translation 5-03,   
 %        chapters/translation 5-08,   
-%        chapters/bibliography and indexes 
+        chapters/bibliography and indexes 
 } \fi
 %
 \ifsarira \includeonly{%
-%    chapters/translation 3-01,
-%    chapters/translation 3-02,
-%    chapters/translation 3-03,
-%    chapters/translation 3-04, % Jan Gerris draft
     chapters/translation 3-05, % Jan Gerris draft
-%    chapters/translation 3-06, % Jan Gerris draft
-%    chapters/translation 3-07, % Jan Gerris draft
-%    chapters/translation 3-08, % Jan Gerris draft
-%    chapters/translation 3-09, % Dominik draft
-%    chapters/translation 3-10, % Jan Gerris draft
-     chapters/bibliography and indexes
+    chapters/bibliography and indexes 
 } \fi       
 %
 \ifcikitsa \includeonly{%
  %  chapters/translation 2-01,
 %    chapters/translation 4-04,
     chapters/translation 4-05,
- chapters/bibliography and indexes
+% chapters/bibliography and indexes
 }
 \fi
 %
